@@ -46,4 +46,8 @@ print(dog2.speak("Bark"))
 print(dog2.run("quickly"))
 
 print("Species:", dog1.species)
+<<<<<<< HEAD
 print("Dog program completed successfully on main branch.")
+=======
+print("Species:", dog1.species)
+print("Dog program completed successfully after resolving merge conflict.")
