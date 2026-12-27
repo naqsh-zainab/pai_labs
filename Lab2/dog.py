@@ -1,25 +1,36 @@
 
 class Dog:
+    """Represent a dog with a name and age."""
+
     species = "mammal"
 
     def __init__(self, name, age):
+        """Initialize the dog's name and age."""
         self.name = name
         self.age = age
 
     def description(self):
+        """Return the dog's name and age."""
         return self.name + " is " + str(self.age) + " years old"
 
     def speak(self, sound):
+        """Return the sound made by the dog."""
         return self.name + " says " + sound
 
 
 class Bulldog(Dog):
+    """Represent a Bulldog."""
+
     def run(self, speed):
+        """Return the dog's running speed."""
         return self.name + " runs " + speed
 
 
 class RussellTerrier(Dog):
+    """Represent a Russell Terrier."""
+
     def run(self, speed):
+        """Return the dog's running speed."""
         return self.name + " runs " + speed
 
 
