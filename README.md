@@ -10,3 +10,5 @@ Course: CAI-201 - Programming for AI
 
 Semester: Fall 2026
 
+Lab 14: Practicing Git branches, commits and merging.
+
