@@ -12,3 +12,5 @@ Semester: Fall 2026
 
 Lab 14: Practicing Git branches, commits and merging.
 
+Repository cloned successfully and remote workflow tested.
+
