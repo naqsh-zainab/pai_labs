@@ -35,3 +35,4 @@ print(dog2.speak("Bark"))
 print(dog2.run("quickly"))
 
 print("Species:", dog1.species)
+print("Dog class and inheritance demonstration completed.")
